@@ -73,10 +73,20 @@ DEF.molecule=()=>{const EL={C:{n:'carbon',c:'#3a3f44',t:'#e7ecef'},H:{n:'hydroge
   {prompt:'Build carbon dioxide, the gas you breathe out.',hint:'1 carbon and 2 oxygen atoms. Clear the hydrogens.',why:'CO2 is 1 carbon bonded to 2 oxygen atoms. Remove one oxygen and you get CO, a poisonous gas.',check:s=>formula(s)==='CO2'},
   {prompt:'Build a molecule that is an element, not a compound.',hint:'Use only one kind of atom, at least 2 of them, like O2 or N2.',why:'O2 or N2 has only one kind of atom, so it is an element, even though the atoms are bonded into a molecule.',check:s=>kinds(s)===1&&(s.C+s.H+s.O+s.N)>=2&&KNOWN[formula(s)]}],
  view:s=>{const atoms=[];['C','N','O','H'].forEach(e=>{for(let i=0;i<s[e];i++)atoms.push(e);});let g=rect(0,0,320,200,C.bg);
-  const n=atoms.length;if(n){const cx=160,cy=92;const centre=atoms[0];const others=atoms.slice(1);
-   others.forEach((e,i)=>{const a=-Math.PI/2+i*2*Math.PI/Math.max(1,others.length),x=cx+Math.cos(a)*46,y=cy+Math.sin(a)*46;g+=line(cx,cy,x,y,C.dim,4);});
+  const n=atoms.length;if(n){const cx=160,cy=92,f=formula(s);
+   let centre,angs;
+   if(f==='H2O'){centre='O';angs=[-52,52];}
+   else if(f==='CO2'||f==='H2'||f==='N2'||f==='O2'||f==='CO'){centre=f[0]==='H'?'H':f[0];angs=f.length===2?[-180]:[-180,0];}
+   else if(f==='CH4'){centre='C';angs=[-40,40,-140,140];}
+   else if(f==='NH3'){centre='N';angs=[-30,30,180];}
+   else if(f==='H2O2'){centre='O';angs=[-50,50,180];}
+   else if(f==='O3'){centre='O';angs=[-60,60];}
+   else {centre=atoms[0];angs=atoms.slice(1).map((_,i)=>-90+i*360/Math.max(1,atoms.length-1));}
+   const pool=atoms.slice();pool.splice(pool.indexOf(centre),1);
+   const R=46;
+   angs.forEach((deg,i)=>{const a=deg*Math.PI/180,x=cx+Math.cos(a)*R,y=cy+Math.sin(a)*R;g+=line(cx,cy,x,y,C.dim,4);});
    g+=circ(cx,cy,e2r(centre),EL[centre].c,`stroke="${C.gray}"`)+txt(cx,cy+5,centre,EL[centre].t,14);
-   others.forEach((e,i)=>{const a=-Math.PI/2+i*2*Math.PI/Math.max(1,others.length),x=cx+Math.cos(a)*46,y=cy+Math.sin(a)*46;g+=circ(x.toFixed(1),y.toFixed(1),e2r(e),EL[e].c,`stroke="${C.gray}"`)+txt(x.toFixed(1),(y+5).toFixed(1),e,EL[e].t,13);});}
+   angs.forEach((deg,i)=>{const e=pool[i],a=deg*Math.PI/180,x=cx+Math.cos(a)*R,y=cy+Math.sin(a)*R;g+=circ(x.toFixed(1),y.toFixed(1),e2r(e),EL[e].c,`stroke="${C.gray}"`)+txt(x.toFixed(1),(y+5).toFixed(1),e,EL[e].t,13);});}
   else g+=txt(160,96,'Add atoms below',C.dim,14);
   const f=formula(s),name=KNOWN[f];g+=txt(160,172,f?f:'—',C.fg,18)+txt(160,192,f?(name?name+' · '+(kinds(s)===1?'element':'compound'):'not a common stable molecule in this kit'):'',name?C.teal:C.gray,12);
   return svg('0 0 320 200',g,'Molecule model '+f);},
@@ -184,35 +194,153 @@ DEF.lunch=()=>{const F={starch:{label:'Starch (bread)',small:'glucose',build:'gl
   again:()=>({stage:0,small:null,msg:''})})};};
 
 // 7.LS1.1 Cell Explorer
-DEF.cell=()=>{const O={
- membrane:{n:'Cell membrane',f:'Thin, flexible layer around every cell. Controls what enters and leaves.',both:true},
- wall:{n:'Cell wall',f:'Stiff layer outside the membrane. Supports and protects plant cells.',plant:true},
- nucleus:{n:'Nucleus',f:'Holds the DNA and directs the cell\'s activities.',both:true},
- cytoplasm:{n:'Cytoplasm',f:'Jelly-like fluid that fills the cell and holds the organelles. Many reactions happen here.',both:true},
- mito:{n:'Mitochondria',f:'Release energy from food (glucose) through cellular respiration. Plant and animal cells both have them.',both:true},
- chloro:{n:'Chloroplasts',f:'Capture light energy and make glucose by photosynthesis.',plant:true},
- vacuole:{n:'Vacuole',f:'Stores water, food, and wastes. Plant cells have one large central vacuole that keeps the plant firm.',both:true},
- lyso:{n:'Lysosomes',f:'Contain chemicals that break down wastes and worn-out cell parts. Most common in animal cells.',animal:true}};
+DEF.cell=()=>{
+ const O={
+  membrane:{n:'Cell membrane',f:'Thin, flexible double layer around every cell. It controls what enters and leaves.',both:true},
+  wall:{n:'Cell wall',f:'Stiff cellulose layer outside the membrane. It supports and protects plant cells. Animal cells do not have a cell wall.',plant:true},
+  nucleus:{n:'Nucleus',f:'Holds the DNA and directs the cell\'s activities. A double membrane called the nuclear envelope surrounds it. The darker spot inside is the nucleolus, where the cell starts making ribosomes.',both:true},
+  cytoplasm:{n:'Cytoplasm',f:'Jelly-like fluid that fills the cell and holds the organelles. Many chemical reactions happen here.',both:true},
+  mito:{n:'Mitochondria',f:'Bean-shaped organelles that release energy from food through cellular respiration. The inner membrane folds into shelves called cristae, which increase the surface area for these reactions. Plant and animal cells both have them.',both:true},
+  chloro:{n:'Chloroplasts',f:'Capture light energy and make glucose by photosynthesis. Inside are stacks of membranes called grana, which hold the green chlorophyll. Found in plant cells and algae, not in animal cells.',plant:true},
+  vacuole:{n:'Vacuole',f:'Stores water, food, and wastes. A plant cell has one large central vacuole that pushes against the cell wall and keeps the plant firm. Animal cells have only small vacuoles.',both:true},
+  lyso:{n:'Lysosomes',f:'Small sacs of digestive chemicals that break down wastes and worn-out cell parts. They are common in animal cells. In plant cells, the large central vacuole does much of this work.',animal:true},
+  rer:{n:'Rough ER',f:'Folded membrane attached to the nucleus and studded with ribosomes (the dots). It helps make proteins and move them through the cell.',both:true},
+  ser:{n:'Smooth ER',f:'Folded membrane with no ribosomes. It helps make lipids (fats) and process some chemicals.',both:true},
+  golgi:{n:'Golgi apparatus',f:'A stack of flattened sacs, like a pile of pancakes. It packages proteins and other materials and sends them where they are needed.',both:true},
+  ribo:{n:'Ribosomes',f:'Tiny structures that build proteins. Some float free in the cytoplasm; others stick to the rough ER. Real ribosomes are much smaller than these dots.',both:true}};
  const has=(t,k)=>O[k].both||(t==='plant'?O[k].plant:O[k].animal);
- return{state:{type:'animal',sel:null},kicker:'Cell Explorer',title:'Who does each job?',blurb:'Tap a part of the cell, or use the buttons. Switch between an animal cell and a plant cell. Some parts are only in one kind.',summary:'Each organelle has a job, and the jobs depend on each other. Plant cells add a cell wall, chloroplasts, and a large central vacuole.',rebuildControls:true,
- steps:[{prompt:'In the animal cell, find the part that releases energy from food.',hint:'Think "power plant."',why:'Mitochondria carry out cellular respiration, releasing energy from glucose for the cell to use.',check:s=>s.type==='animal'&&s.sel==='mito'},
+ const miss=(t,k)=>t==='animal'?`Animal cells do not have this. ${O[k].f}`:(k==='lyso'?'Plant cells usually do not show lysosomes. The large central vacuole does much of the breaking-down and storage work.':`Plant cells do not have this. ${O[k].f}`);
+ return{state:{type:'animal',sel:null},kicker:'Cell Explorer',title:'Who does each job?',blurb:'Tap a part of the cell, or use the buttons. Switch between an animal cell and a plant cell. Some parts are only in one kind. This diagram is drawn like a textbook model, with the parts you would label in class.',summary:'Each organelle has a job, and the jobs depend on each other. Plant cells add a cell wall, chloroplasts, and a large central vacuole. Both kinds of cell have a nucleus (with a nucleolus and nuclear envelope), mitochondria with cristae, ribosomes, ER, and a Golgi apparatus.',rebuildControls:true,
+ steps:[{prompt:'In the animal cell, find the part that releases energy from food.',hint:'Think "power plant." Look for bean-shaped organelles with folds inside.',why:'Mitochondria carry out cellular respiration, releasing energy from glucose for the cell to use. The inner folds are cristae.',check:s=>s.type==='animal'&&s.sel==='mito'},
   {prompt:'In the animal cell, find the part that breaks down worn-out parts and wastes.',hint:'Small sacs full of digestive chemicals.',why:'Lysosomes break down old cell parts and wastes so they can be removed or reused.',check:s=>s.type==='animal'&&s.sel==='lyso'},
-  {prompt:'Switch to the plant cell. Find the part that captures light energy.',hint:'Green, and only in plant cells (and algae).',why:'Chloroplasts use light to make glucose. Plant cells still need mitochondria to release that energy.',check:s=>s.type==='plant'&&s.sel==='chloro'},
-  {prompt:'In the plant cell, find the part that stops a plant from wilting when it is full of water.',hint:'The big storage sac in the middle.',why:'The large central vacuole fills with water and pushes against the cell wall, keeping the plant firm. When it loses water, the plant wilts.',check:s=>s.type==='plant'&&s.sel==='vacuole'}],
- view:s=>{const P=s.type==='plant',hi=k=>s.sel===k?`stroke="${C.yellow}" stroke-width="3"`:'';let g=rect(0,0,320,220,C.bg);
-  if(P){g+=`<rect data-pick="wall" x="40" y="14" width="240" height="190" rx="10" fill="#2a3a22" ${hi('wall')||`stroke="#6d8f4e" stroke-width="6"`} style="cursor:pointer"/>`+`<rect data-pick="membrane" x="50" y="24" width="220" height="170" rx="8" fill="#1e2a22" ${hi('membrane')||`stroke="${C.teal}" stroke-width="2"`} style="cursor:pointer"/>`+`<rect data-pick="cytoplasm" x="54" y="28" width="212" height="162" rx="6" fill="#1e2a22" ${hi('cytoplasm')} style="cursor:pointer"/>`+
-   `<rect data-pick="vacuole" x="110" y="60" width="120" height="100" rx="30" fill="#2c4a5a" ${hi('vacuole')} style="cursor:pointer"/>`+txt(170,114,'central vacuole',C.gray,10,'middle','pointer-events="none"');
-   [[70,50],[250,60],[66,170],[250,170],[80,110]].forEach(([x,y])=>g+=`<ellipse data-pick="chloro" cx="${x}" cy="${y}" rx="13" ry="7" fill="#3f8f47" ${hi('chloro')} style="cursor:pointer"/>`);}
-  else{g+=`<ellipse data-pick="membrane" cx="160" cy="110" rx="140" ry="98" fill="#2a1f24" ${hi('membrane')||`stroke="${C.teal}" stroke-width="3"`} style="cursor:pointer"/>`+`<ellipse data-pick="cytoplasm" cx="160" cy="110" rx="134" ry="92" fill="#2a1f24" ${hi('cytoplasm')} style="cursor:pointer"/>`;
-   [[230,70],[250,140],[95,160]].forEach(([x,y])=>g+=`<circle data-pick="lyso" cx="${x}" cy="${y}" r="9" fill="#8a5a9f" ${hi('lyso')} style="cursor:pointer"/>`);
-   g+=`<ellipse data-pick="vacuole" cx="110" cy="70" rx="16" ry="12" fill="#2c4a5a" ${hi('vacuole')} style="cursor:pointer"/>`;}
-  g+=`<circle data-pick="nucleus" cx="${P?250:160}" cy="${P?115:110}" r="${P?18:28}" fill="#4a3c6a" ${hi('nucleus')} style="cursor:pointer"/>`;
-  (P?[[130,40],[200,180]]:[[95,110],[220,105],[175,165],[135,60]]).forEach(([x,y])=>g+=`<ellipse data-pick="mito" cx="${x}" cy="${y}" rx="15" ry="8" fill="${C.rose}" ${hi('mito')} style="cursor:pointer"/>`);
-  g+=txt(160,216,P?'Plant cell':'Animal cell',C.gray,11);
-  const info=s.sel?(has(s.type,s.sel)?`<p><b>${O[s.sel].n}.</b> ${esc(O[s.sel].f)}</p>`:`<p><b>${O[s.sel].n}:</b> ${s.type==='animal'?'animal cells do not have this.':'plant cells rely mostly on their central vacuole for this job.'} ${esc(O[s.sel].f)}</p>`):'<p class="muted">Tap a part of the cell.</p>';
-  return svg('0 0 320 220',g,(P?'Plant':'Animal')+' cell diagram')+info;},
+  {prompt:'Switch to the plant cell. Find the part that captures light energy.',hint:'Green, only in plant cells (and algae), with stacked membranes inside.',why:'Chloroplasts use light to make glucose. The stacks inside are grana, which hold chlorophyll. Plant cells still need mitochondria to release that energy.',check:s=>s.type==='plant'&&s.sel==='chloro'},
+  {prompt:'In the plant cell, find the part that stops a plant from wilting when it is full of water.',hint:'The huge storage sac that fills most of the plant cell.',why:'The large central vacuole fills with water and pushes against the cell wall, keeping the plant firm. When it loses water, the plant wilts.',check:s=>s.type==='plant'&&s.sel==='vacuole'}],
+ view:s=>{
+  const P=s.type==='plant';
+  const on=k=>s.sel===k;
+  const hi=(k,def)=>on(k)?`stroke="${C.yellow}" stroke-width="2.8"`:def;
+  const lab=(x,y,anchor,lx,ly,label,k)=>`<line x1="${lx}" y1="${ly}" x2="${x}" y2="${y-2}" stroke="${on(k)?C.yellow:C.dim}" stroke-width="1" pointer-events="none"/>`+txt(x,y,label,on(k)?C.yellow:C.gray,10,anchor,'pointer-events="none"');
+  const mito=(x,y,rot)=>{
+   const h=hi('mito',`stroke="#8a4540" stroke-width="1.5"`);
+   return `<g data-pick="mito" transform="translate(${x} ${y}) rotate(${rot})" style="cursor:pointer">
+    <ellipse rx="24" ry="12.5" fill="#d58a80" ${h}/>
+    <ellipse rx="20" ry="9" fill="none" stroke="#8a4540" stroke-width="0.9" pointer-events="none"/>
+    <path d="M-14,-3 L-10,6 L-5,-4 L-1,6 L5,-4 L9,6 L14,-2" fill="none" stroke="#7a3c38" stroke-width="1.15" pointer-events="none"/>
+   </g>`;};
+  const chloro=(x,y,rot)=>{
+   const h=hi('chloro',`stroke="#1e5a28" stroke-width="1.5"`);
+   const gran=(gx,gy)=>`<g transform="translate(${gx} ${gy})" pointer-events="none">
+     <rect x="-6" y="-5" width="12" height="2.2" rx="0.8" fill="#1d4d22"/>
+     <rect x="-6" y="-2.4" width="12" height="2.2" rx="0.8" fill="#163d1b"/>
+     <rect x="-6" y="0.2" width="12" height="2.2" rx="0.8" fill="#1d4d22"/>
+     <rect x="-6" y="2.8" width="12" height="2.2" rx="0.8" fill="#163d1b"/>
+    </g>`;
+   return `<g data-pick="chloro" transform="translate(${x} ${y}) rotate(${rot})" style="cursor:pointer">
+    <ellipse rx="26" ry="14" fill="#3f9a4a" ${h}/>
+    <ellipse rx="23" ry="11.5" fill="none" stroke="#2a6b32" stroke-width="0.8" pointer-events="none"/>
+    ${gran(-9,-1)}${gran(7,1)}
+   </g>`;};
+  const nucleus=(x,y,rx,ry)=>{
+   const h=hi('nucleus',`stroke="#b7a6d8" stroke-width="2.2"`);
+   const pores=[];
+   for(let i=0;i<8;i++){const a=-0.3+i*(Math.PI*2/8);pores.push(`<circle cx="${(Math.cos(a)*rx).toFixed(1)}" cy="${(Math.sin(a)*ry).toFixed(1)}" r="2.6" fill="#3a2a48" stroke="#b7a6d8" stroke-width="0.8" pointer-events="none"/>`);}
+   return `<g data-pick="nucleus" transform="translate(${x} ${y})" style="cursor:pointer">
+    <ellipse rx="${rx+3}" ry="${ry+3}" fill="#5a4a78" ${h}/>
+    <ellipse rx="${rx}" ry="${ry}" fill="#4a3a68" stroke="#c4b4e0" stroke-width="1.4" pointer-events="none"/>
+    ${pores.join('')}
+    <path d="M${-rx*0.45},${-ry*0.2} q ${rx*0.2} ${-ry*0.35} ${rx*0.4} ${-ry*0.05}" fill="none" stroke="#7a6a98" stroke-width="1.2" pointer-events="none"/>
+    <path d="M${-rx*0.15},${ry*0.15} q ${rx*0.25} ${ry*0.3} ${rx*0.5} 0" fill="none" stroke="#7a6a98" stroke-width="1.2" pointer-events="none"/>
+    <circle cx="${(-rx*0.15).toFixed(1)}" cy="${(ry*0.05).toFixed(1)}" r="${Math.max(7,ry*0.28)}" fill="#2c1e42" stroke="#8a70b0" stroke-width="1" pointer-events="none"/>
+    <text x="${(-rx*0.15).toFixed(1)}" y="${(ry*0.05+3).toFixed(1)}" fill="#c8bdd8" font-size="7" text-anchor="middle" pointer-events="none">nucleolus</text>
+   </g>`;};
+  const golgi=(x,y,rot,flip)=>{
+   const h=hi('golgi',`stroke="#c4a45a" stroke-width="1.4"`);
+   let sacs='';
+   for(let i=0;i<5;i++){const yy=-10+i*5,w=22-Math.abs(i-2)*3,sk=flip?-1:1;sacs+=`<path d="M${-w} ${yy} Q 0 ${yy-6*sk} ${w} ${yy}" fill="none" stroke="#e0c35a" stroke-width="2.6" pointer-events="none"/>`;}
+   return `<g data-pick="golgi" transform="translate(${x} ${y}) rotate(${rot})" style="cursor:pointer">
+    <ellipse rx="26" ry="16" fill="transparent" ${on('golgi')?h:''}/>
+    ${sacs}
+    <circle cx="${flip?-20:20}" cy="12" r="3" fill="#e0c35a" opacity=".85" pointer-events="none"/>
+    <circle cx="${flip?-16:18}" cy="17" r="2.2" fill="#e0c35a" opacity=".85" pointer-events="none"/>
+   </g>`;};
+  const rer=(x,y,rot,sx)=>{
+   const h=hi('rer',`stroke="#6ea8c8" stroke-width="1.6"`);
+   let bands='',dots='';
+   for(let i=0;i<4;i++){const yy=-10+i*7;bands+=`<path d="M-28 ${yy} Q -8 ${yy-4} 8 ${yy} T 36 ${yy}" fill="none" stroke="#7eb8d0" stroke-width="2.4"/>`;
+    for(let d=0;d<8;d++){const px=-24+d*8,py=yy-3.2+(d%2?0.6:-0.4);dots+=`<circle cx="${px}" cy="${py}" r="1.6" fill="#d8d0c0" pointer-events="none"/>`;}}
+   return `<g data-pick="rer" transform="translate(${x} ${y}) rotate(${rot}) scale(${sx||1},1)" style="cursor:pointer">
+    <rect x="-30" y="-16" width="70" height="36" fill="transparent" ${on('rer')?h:''}/>
+    ${bands}${dots}
+   </g>`;};
+  const ser=(x,y,rot)=>{
+   const h=hi('ser',`stroke="#5a9a8a" stroke-width="1.5"`);
+   return `<g data-pick="ser" transform="translate(${x} ${y}) rotate(${rot})" style="cursor:pointer">
+    <ellipse rx="28" ry="16" fill="transparent" ${on('ser')?h:''}/>
+    <path d="M-22,0 C-22,-10 -8,-12 -4,-4 C0,6 10,8 16,0 C20,-8 26,-2 24,6 C20,14 6,10 0,6 C-10,0 -22,10 -22,0" fill="none" stroke="#6eb8a8" stroke-width="2.2"/>
+    <path d="M-12,8 C-4,16 10,14 14,8" fill="none" stroke="#6eb8a8" stroke-width="2.2"/>
+   </g>`;};
+  const ribo=pts=>pts.map(([x,y])=>`<circle data-pick="ribo" cx="${x}" cy="${y}" r="2.3" fill="#e6dcc8" stroke="${on('ribo')?C.yellow:'#9a9078'}" stroke-width="${on('ribo')?1.4:0.6}" style="cursor:pointer"/>`).join('');
+  let g=rect(0,0,520,360,C.bg);
+  if(P){
+   const wallStroke=on('wall')?C.yellow:'#5c6f32';
+   const memStroke=on('membrane')?C.yellow:C.teal;
+   g+=`<rect data-pick="wall" x="96" y="22" width="328" height="316" rx="14" fill="#6d8040" stroke="${wallStroke}" stroke-width="${on('wall')?4:2}" style="cursor:pointer"/>`;
+   g+=`<rect data-pick="cytoplasm" x="114" y="40" width="292" height="280" rx="8" fill="${on('cytoplasm')?'#2c4a34':'#1c3322'}" stroke="none" style="cursor:pointer"/>`;
+   g+=`<rect data-pick="membrane" x="114" y="40" width="292" height="280" rx="8" fill="none" stroke="${memStroke}" stroke-width="${on('membrane')?3.5:2.2}" style="cursor:pointer" pointer-events="stroke"/>`;
+   g+=`<path data-pick="vacuole" d="M155,68 C230,50 330,52 382,78 C400,140 398,230 378,278 C300,312 230,308 200,298 C168,288 158,268 168,248 C148,230 140,180 148,120 C150,90 150,74 155,68 Z" fill="${on('vacuole')?'#4a7a88':'#2f5e6a'}" ${hi('vacuole',`stroke="#4a8490" stroke-width="1.4`)}" style="cursor:pointer"/>`;
+   g+=txt(270,175,'central vacuole',on('vacuole')?C.yellow:'#9cc4cc',12,'middle','pointer-events="none"');
+   g+=nucleus(150,278,28,23);
+   g+=rer(200,305,8,0.7);
+   g+=golgi(125,200,80,true);
+   g+=ser(125,140,70);
+   g+=chloro(150,78,-25)+chloro(250,58,8)+chloro(350,78,20)+chloro(385,170,-80)+chloro(360,270,30)+chloro(250,310,-8);
+   g+=mito(195,95,25)+mito(380,120,-70)+mito(125,240,70);
+   g+=ribo([[175,120],[130,165],[200,330],[390,230],[365,95],[300,325]]);
+   g+=lab(42,36,'start',96,30,'cell wall','wall');
+   g+=lab(42,68,'start',114,48,'cell membrane','membrane');
+   g+=lab(42,140,'start',125,140,'smooth ER','ser');
+   g+=lab(42,175,'start',130,165,'cytoplasm','cytoplasm');
+   g+=lab(42,218,'start',125,200,'Golgi apparatus','golgi');
+   g+=lab(42,278,'start',128,278,'nucleus','nucleus');
+   g+=lab(42,322,'start',190,312,'rough ER','rer');
+   g+=lab(478,70,'end',350,78,'chloroplast','chloro');
+   g+=lab(478,125,'end',380,120,'mitochondrion','mito');
+   g+=lab(478,230,'end',390,230,'ribosomes','ribo');
+   g+=lab(478,310,'end',360,270,'chloroplast','chloro');
+  }else{
+   const blob='M260,46 C368,38 455,92 450,180 C446,262 362,318 258,316 C150,318 64,262 60,178 C55,96 150,52 260,46 Z';
+   g+=`<path data-pick="cytoplasm" d="${blob}" fill="${on('cytoplasm')?'#4a3238':'#3a242c'}" style="cursor:pointer"/>`;
+   g+=`<path data-pick="membrane" d="${blob}" fill="none" stroke="${on('membrane')?C.yellow:C.teal}" stroke-width="${on('membrane')?4:3}" style="cursor:pointer" pointer-events="stroke"/>`;
+   g+=`<ellipse data-pick="vacuole" cx="200" cy="92" rx="18" ry="14" fill="#2f5e6a" ${hi('vacuole',`stroke="#4a8490" stroke-width="1`)}" style="cursor:pointer"/>`;
+   g+=nucleus(155,175,50,42);
+   g+=rer(230,165,8,1);
+   g+=ser(300,250,-20);
+   g+=golgi(370,150,15,false);
+   g+=mito(230,78,-28)+mito(355,88,32)+mito(340,255,-48)+mito(155,255,18);
+   g+=`<g data-pick="lyso" style="cursor:pointer">`;
+   [[305,72,11],[400,210,10],[200,268,9.5]].forEach(([x,y,r])=>{g+=`<circle cx="${x}" cy="${y}" r="${r}" fill="#9a6ab8" ${hi('lyso',`stroke="#6a4078" stroke-width="1.2`)}"/>`;});
+   g+=`</g>`;
+   g+=ribo([[210,130],[250,230],[320,120],[280,280],[390,250],[120,230],[180,210],[330,200]]);
+   g+=lab(36,46,'start',90,70,'cell membrane','membrane');
+   g+=lab(36,90,'start',185,92,'vacuole','vacuole');
+   g+=lab(36,130,'start',108,145,'nuclear envelope','nucleus');
+   g+=lab(36,168,'start',105,175,'nucleus','nucleus');
+   g+=lab(36,210,'start',80,200,'cytoplasm','cytoplasm');
+   g+=lab(36,255,'start',155,255,'mitochondrion','mito');
+   g+=lab(36,302,'start',200,268,'lysosome','lyso');
+   g+=txt(255,136,'rough ER',on('rer')?C.yellow:C.gray,10,'middle','pointer-events="none"');
+   g+=lab(488,78,'end',370,85,'mitochondrion','mito');
+   g+=lab(488,150,'end',385,150,'Golgi apparatus','golgi');
+   g+=lab(488,210,'end',400,210,'lysosome','lyso');
+   g+=lab(488,262,'end',325,250,'smooth ER','ser');
+   g+=lab(488,312,'end',390,250,'ribosomes','ribo');
+  }
+  g+=txt(260,348,P?'Plant cell  ·  thick wall, chloroplasts, large central vacuole':'Animal cell  ·  flexible membrane, no cell wall',C.gray,11);
+  const info=s.sel?(has(s.type,s.sel)?`<p><b>${O[s.sel].n}.</b> ${esc(O[s.sel].f)}</p>`:`<p><b>${O[s.sel].n}:</b> ${esc(miss(s.type,s.sel))}</p>`):'<p class="muted">Tap a part of the cell. Lines and labels match a standard textbook diagram.</p>';
+  return svg('0 0 520 360',g,(P?'Plant':'Animal')+' cell diagram')+info;},
  controls:s=>choice('type','Cell type',[{id:'animal',label:'Animal cell'},{id:'plant',label:'Plant cell'}],s.type)+`<div class="ctl"><span>Or choose a part</span>${Object.keys(O).map(k=>`<button class="btn ${s.sel===k?'':'alt'}" data-act="pick" data-arg="${k}">${esc(O[k].n)}</button>`).join('')}</div>`,
  bind:(root,s,set)=>bindAll(root,s,set,{_choose:()=>({sel:null}),pick:(s,k)=>({sel:k})},(s,k)=>({sel:k}))};};
+
 
 // 7.LS1.2 Microbe Sorter
 DEF.microbe=()=>{const ORG=[
