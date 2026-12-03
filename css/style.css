@@ -48,3 +48,6 @@ input[type=checkbox]{width:22px;height:22px}
 .std{border-left:4px solid #2bb673}.lab-stage svg [data-pick]:hover{opacity:.85}
 @media (max-width:640px){.dtable{font-size:13px}.eq{font-size:18px}.base{min-width:28px}}
 .labtile .muted{display:block}
+
+#resume-out,#resume-in{width:100%;box-sizing:border-box;font:16px monospace;min-height:88px;padding:8px;word-break:break-all}
+#resume-msg{font-size:16px}
