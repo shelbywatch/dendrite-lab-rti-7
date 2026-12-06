@@ -49,6 +49,34 @@ input[type=checkbox]{width:22px;height:22px}
 @media (max-width:640px){.dtable{font-size:13px}.eq{font-size:18px}.base{min-width:28px}}
 .labtile .muted{display:block}
 
+/* Read aloud */
+.readbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:8px 0 12px}
+.readbar .btn{margin:0;display:inline-flex;align-items:center;justify-content:center;gap:8px}
+.read-btn{background:#2bb673;color:#06110b}
+.read-speed{display:inline-flex;gap:4px;align-items:center}
+.speed-btn[aria-pressed="true"]{background:#2bb673;color:#06110b}
+.read-note{flex-basis:100%;margin:0;color:#ffe2a3;font-size:16px}
+.rsent-on{background:#ffe08a;color:#1a1404;border-radius:4px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.choice-row{display:flex;gap:8px;align-items:stretch}
+.choice-row .choice{flex:1;margin:8px 0}
+.icon-read{flex:0 0 auto;align-self:center;width:48px;min-width:48px;height:48px;min-height:48px;padding:0;display:inline-flex;align-items:center;justify-content:center;background:#24313a;color:#e8eef2;border:1px solid #3a4d5a;border-radius:10px;cursor:pointer}
+.icon-read:hover,.icon-read:focus-visible{background:#2e4250;color:#fff}
+.icon-read[aria-pressed="true"]{background:#2bb673;color:#06110b}
+.ico{display:block}
+button.keyword{font:inherit;font-weight:700;color:#9fd4ff;background:transparent;border:2px solid transparent;border-bottom:2px dashed #6eb8d4;border-radius:8px;padding:8px 6px;min-height:44px;cursor:pointer;text-align:left}
+button.keyword:hover,button.keyword:focus-visible{color:#fff;background:#1a333d;border-color:#6eb8d4}
+.read-btn:focus-visible,.read-stop:focus-visible,.speed-btn:focus-visible,.icon-read:focus-visible,button.keyword:focus-visible,.vocab-x:focus-visible{outline:3px solid #ffe08a;outline-offset:2px}
+.vocab-back{position:fixed;inset:0;background:rgba(0,0,0,.66);display:flex;align-items:center;justify-content:center;z-index:80;padding:16px}
+.vocab-card{position:relative;background:#141d23;border:1px solid #2c3b45;border-radius:14px;padding:16px 16px 12px;max-width:440px;width:100%;max-height:min(92vh,720px);overflow:auto}
+.vocab-card h2{margin:0 48px 8px 0;font-size:22px}
+.vocab-x{position:absolute;top:10px;right:10px;margin:0}
+.vocab-fig{margin:0 0 8px}
+.vocab-fig img{width:100%;height:auto;max-height:240px;object-fit:contain;background:#f7f4ec;border-radius:10px;display:block}
+.vocab-credit{margin-top:6px;font-size:12px;color:#9fb3c0}
+.vocab-def{font-size:18px;margin:8px 0}
+.vocab-hint{margin:8px 0 0}
+@media (max-width:640px){.vocab-credit{font-size:14px}}
+
 #resume-out,#resume-in{width:100%;box-sizing:border-box;font:16px monospace;min-height:88px;padding:8px;word-break:break-all}
 #resume-msg{font-size:16px}
 .diagrams figure.diagram{margin:0 0 18px;padding:0}
