@@ -1,104 +1,99 @@
 # Vocabulary diagram credits
 
-Every key-word picture in Dendrite Lab 7 is an original diagram drawn for this app.
-They are simplified textbook models for 7th grade. Organelle drawings are not to scale.
-No third-party image file is embedded. The license URL for each picture is the CC0 deed below.
+Each key-word card shows a short credit line. This file is the full record: author, license, license URL, and source.
 
-- Author: Dendrite Lab
-- License: CC0 1.0 Universal (public domain dedication)
-- License URL: https://creativecommons.org/publicdomain/zero/1.0/
-- Source: original file in this repository (path in the table). There is no external image URL.
+Diagrams marked Dendrite Lab are original drawings for this app, dedicated to the public domain under CC0 1.0.
+The other diagrams are openly licensed works saved in this repository so the app does not hotlink them.
 
-| Key word | File | Standard | Author | License | License URL |
-| --- | --- | --- | --- | --- | --- |
-| atom | img/vocab/atom.svg | 7.PS1.1 | Dendrite Lab | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ |
-| element | img/vocab/element.svg | 7.PS1.1 | Dendrite Lab | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ |
-| molecule | img/vocab/molecule.svg | 7.PS1.1 | Dendrite Lab | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ |
-| compound | img/vocab/compound.svg | 7.PS1.1 | Dendrite Lab | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ |
-| chemical formula | img/vocab/chemical-formula.svg | 7.PS1.1 | Dendrite Lab | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ |
-| physical property | img/vocab/physical-property.svg | 7.PS1.2 | Dendrite Lab | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ |
-| mixture | img/vocab/mixture.svg | 7.PS1.2 | Dendrite Lab | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ |
-| reactant | img/vocab/reactant.svg | 7.PS1.2 | Dendrite Lab | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ |
-| product | img/vocab/product.svg | 7.PS1.2 | Dendrite Lab | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ |
-| precipitate | img/vocab/precipitate.svg | 7.PS1.2 | Dendrite Lab | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ |
-| particle | img/vocab/particle.svg | 7.PS1.3 | Dendrite Lab | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ |
-| temperature | img/vocab/temperature.svg | 7.PS1.3 | Dendrite Lab | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ |
-| thermal energy | img/vocab/thermal-energy.svg | 7.PS1.3 | Dendrite Lab | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ |
-| pressure | img/vocab/pressure.svg | 7.PS1.3 | Dendrite Lab | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ |
-| state of matter | img/vocab/state-of-matter.svg | 7.PS1.3 | Dendrite Lab | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ |
-| Law of Conservation of Mass | img/vocab/law-of-conservation-of-mass.svg | 7.PS1.4 | Dendrite Lab | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ |
-| coefficient | img/vocab/coefficient.svg | 7.PS1.4 | Dendrite Lab | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ |
-| subscript | img/vocab/subscript.svg | 7.PS1.4 | Dendrite Lab | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ |
-| balanced equation | img/vocab/balanced-equation.svg | 7.PS1.4 | Dendrite Lab | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ |
-| closed system | img/vocab/closed-system.svg | 7.PS1.4 | Dendrite Lab | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ |
-| exothermic | img/vocab/exothermic.svg | 7.PS3.1 | Dendrite Lab | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ |
-| endothermic | img/vocab/endothermic.svg | 7.PS3.1 | Dendrite Lab | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ |
-| independent variable | img/vocab/independent-variable.svg | 7.PS3.1 | Dendrite Lab | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ |
-| dependent variable | img/vocab/dependent-variable.svg | 7.PS3.1 | Dendrite Lab | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ |
-| controlled variables | img/vocab/controlled-variables.svg | 7.PS3.1 | Dendrite Lab | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ |
-| digestion | img/vocab/digestion.svg | 7.PS3.2 | Dendrite Lab | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ |
-| glucose | img/vocab/glucose.svg | 7.PS3.2 | Dendrite Lab | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ |
-| amino acids | img/vocab/amino-acids.svg | 7.PS3.2 | Dendrite Lab | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ |
-| cellular respiration | img/vocab/cellular-respiration.svg | 7.PS3.2 | Dendrite Lab | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ |
-| growth | img/vocab/growth.svg | 7.PS3.2 | Dendrite Lab | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ |
-| organelle | img/vocab/organelle.svg | 7.LS1.1 | Dendrite Lab | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ |
-| nucleus | img/vocab/nucleus.svg | 7.LS1.1 | Dendrite Lab | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ |
-| mitochondria | img/vocab/mitochondria.svg | 7.LS1.1 | Dendrite Lab | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ |
-| chloroplast | img/vocab/chloroplast.svg | 7.LS1.1 | Dendrite Lab | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ |
-| cell wall | img/vocab/cell-wall.svg | 7.LS1.1 | Dendrite Lab | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ |
-| unicellular | img/vocab/unicellular.svg | 7.LS1.2 | Dendrite Lab | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ |
-| multicellular | img/vocab/multicellular.svg | 7.LS1.2 | Dendrite Lab | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ |
-| prokaryote | img/vocab/prokaryote.svg | 7.LS1.2 | Dendrite Lab | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ |
-| eukaryote | img/vocab/eukaryote.svg | 7.LS1.2 | Dendrite Lab | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ |
-| domain | img/vocab/domain.svg | 7.LS1.2 | Dendrite Lab | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ |
-| tissue | img/vocab/tissue.svg | 7.LS1.3 | Dendrite Lab | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ |
-| organ | img/vocab/organ.svg | 7.LS1.3 | Dendrite Lab | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ |
-| organ system | img/vocab/organ-system.svg | 7.LS1.3 | Dendrite Lab | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ |
-| hierarchy | img/vocab/hierarchy.svg | 7.LS1.3 | Dendrite Lab | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ |
-| interact | img/vocab/interact.svg | 7.LS1.3 | Dendrite Lab | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ |
-| genetic factor | img/vocab/genetic-factor.svg | 7.LS1.4 | Dendrite Lab | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ |
-| environmental factor | img/vocab/environmental-factor.svg | 7.LS1.4 | Dendrite Lab | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ |
-| breed | img/vocab/breed.svg | 7.LS1.4 | Dendrite Lab | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ |
-| variable | img/vocab/variable.svg | 7.LS1.4 | Dendrite Lab | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ |
-| data | img/vocab/data.svg | 7.LS1.4 | Dendrite Lab | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ |
-| stimulus | img/vocab/stimulus.svg | 7.LS1.5 | Dendrite Lab | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ |
-| sensory receptor | img/vocab/sensory-receptor.svg | 7.LS1.5 | Dendrite Lab | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ |
-| neuron | img/vocab/neuron.svg | 7.LS1.5 | Dendrite Lab | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ |
-| reflex | img/vocab/reflex.svg | 7.LS1.5 | Dendrite Lab | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ |
-| learned behavior | img/vocab/learned-behavior.svg | 7.LS1.5 | Dendrite Lab | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ |
-| asexual reproduction | img/vocab/asexual-reproduction.svg | 7.LS1.6 | Dendrite Lab | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ |
-| sexual reproduction | img/vocab/sexual-reproduction.svg | 7.LS1.6 | Dendrite Lab | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ |
-| sex cell | img/vocab/sex-cell.svg | 7.LS1.6 | Dendrite Lab | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ |
-| clone | img/vocab/clone.svg | 7.LS1.6 | Dendrite Lab | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ |
-| genetic variation | img/vocab/genetic-variation.svg | 7.LS1.6 | Dendrite Lab | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ |
-| photosynthesis | img/vocab/photosynthesis.svg | 7.LS1.7 | Dendrite Lab | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ |
-| anaerobic respiration | img/vocab/anaerobic-respiration.svg | 7.LS1.7 | Dendrite Lab | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ |
-| fermentation | img/vocab/fermentation.svg | 7.LS1.7 | Dendrite Lab | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ |
-| biotic | img/vocab/biotic.svg | 7.LS2.1 | Dendrite Lab | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ |
-| abiotic | img/vocab/abiotic.svg | 7.LS2.1 | Dendrite Lab | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ |
-| producer | img/vocab/producer.svg | 7.LS2.1 | Dendrite Lab | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ |
-| decomposer | img/vocab/decomposer.svg | 7.LS2.1 | Dendrite Lab | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ |
-| carbon cycle | img/vocab/carbon-cycle.svg | 7.LS2.1 | Dendrite Lab | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ |
-| chromosome | img/vocab/chromosome.svg | 7.LS3.1 | Dendrite Lab | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ |
-| DNA | img/vocab/dna.svg | 7.LS3.1 | Dendrite Lab | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ |
-| gene | img/vocab/gene.svg | 7.LS3.1 | Dendrite Lab | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ |
-| protein | img/vocab/protein.svg | 7.LS3.1 | Dendrite Lab | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ |
-| allele | img/vocab/allele.svg | 7.LS3.1 | Dendrite Lab | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ |
-| mutation | img/vocab/mutation.svg | 7.LS3.2 | Dendrite Lab | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ |
-| harmful mutation | img/vocab/harmful-mutation.svg | 7.LS3.2 | Dendrite Lab | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ |
-| beneficial mutation | img/vocab/beneficial-mutation.svg | 7.LS3.2 | Dendrite Lab | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ |
-| neutral mutation | img/vocab/neutral-mutation.svg | 7.LS3.2 | Dendrite Lab | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ |
-| inherited | img/vocab/inherited.svg | 7.LS3.2 | Dendrite Lab | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ |
-| dominant allele | img/vocab/dominant-allele.svg | 7.LS3.3 | Dendrite Lab | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ |
-| recessive allele | img/vocab/recessive-allele.svg | 7.LS3.3 | Dendrite Lab | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ |
-| genotype | img/vocab/genotype.svg | 7.LS3.3 | Dendrite Lab | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ |
-| phenotype | img/vocab/phenotype.svg | 7.LS3.3 | Dendrite Lab | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ |
-| Punnett square | img/vocab/punnett-square.svg | 7.LS3.3 | Dendrite Lab | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ |
-| criteria | img/vocab/criteria.svg | 7.ETS1.1 | Dendrite Lab | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ |
-| constraints | img/vocab/constraints.svg | 7.ETS1.1 | Dendrite Lab | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ |
-| prototype | img/vocab/prototype.svg | 7.ETS1.1 | Dendrite Lab | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ |
-| trade-off | img/vocab/trade-off.svg | 7.ETS1.1 | Dendrite Lab | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ |
-| rejection | img/vocab/rejection.svg | 7.ETS1.1 | Dendrite Lab | CC0 1.0 | https://creativecommons.org/publicdomain/zero/1.0/ |
+| Key word | File | Author and license | Source |
+| --- | --- | --- | --- |
+| atom | img/vocab/atom.svg | Author: Pumbaa, based on work by Greg Robson. License: CC BY-SA 2.0 uk. https://creativecommons.org/licenses/by-sa/2.0/uk/ | https://commons.wikimedia.org/wiki/File:Electron_shell_006_Carbon.svg |
+| element | img/vocab/element.svg | Author: Dendrite Lab. License: CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/ | Original diagram in this repository |
+| molecule | img/vocab/molecule.svg | Author: Dbc334 and Jynto. License: Public domain. https://creativecommons.org/publicdomain/mark/1.0/ | https://commons.wikimedia.org/wiki/File:Water_molecule_3D.svg |
+| compound | img/vocab/compound.svg | Author: Dendrite Lab. License: CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/ | Original diagram in this repository |
+| chemical formula | img/vocab/chemical-formula.svg | Author: Dendrite Lab. License: CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/ | Original diagram in this repository |
+| physical property | img/vocab/physical-property.svg | Author: Dendrite Lab. License: CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/ | Original diagram in this repository |
+| mixture | img/vocab/mixture.svg | Author: Dendrite Lab. License: CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/ | Original diagram in this repository |
+| reactant | img/vocab/reactant.svg | Author: Dendrite Lab. License: CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/ | Original diagram in this repository |
+| product | img/vocab/product.svg | Author: Dendrite Lab. License: CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/ | Original diagram in this repository |
+| precipitate | img/vocab/precipitate.svg | Author: Dendrite Lab. License: CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/ | Original diagram in this repository |
+| particle | img/vocab/particle.svg | Author: Dendrite Lab. License: CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/ | Original diagram in this repository |
+| temperature | img/vocab/temperature.svg | Author: Dendrite Lab. License: CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/ | Original diagram in this repository |
+| thermal energy | img/vocab/thermal-energy.svg | Author: Dendrite Lab. License: CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/ | Original diagram in this repository |
+| pressure | img/vocab/pressure.svg | Author: Dendrite Lab. License: CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/ | Original diagram in this repository |
+| state of matter | img/vocab/state-of-matter.jpg | Author: Brightyellowjeans. License: CC BY-SA 4.0. https://creativecommons.org/licenses/by-sa/4.0/ | https://commons.wikimedia.org/wiki/File:Solids_liquids_and_gases_-_particle_model.jpg |
+| Law of Conservation of Mass | img/vocab/law-of-conservation-of-mass.svg | Author: Dendrite Lab. License: CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/ | Original diagram in this repository |
+| coefficient | img/vocab/coefficient.svg | Author: Dendrite Lab. License: CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/ | Original diagram in this repository |
+| subscript | img/vocab/subscript.svg | Author: Dendrite Lab. License: CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/ | Original diagram in this repository |
+| balanced equation | img/vocab/balanced-equation.svg | Author: Dendrite Lab. License: CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/ | Original diagram in this repository |
+| closed system | img/vocab/closed-system.svg | Author: Dendrite Lab. License: CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/ | Original diagram in this repository |
+| exothermic | img/vocab/exothermic.svg | Author: Dendrite Lab. License: CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/ | Original diagram in this repository |
+| endothermic | img/vocab/endothermic.svg | Author: Dendrite Lab. License: CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/ | Original diagram in this repository |
+| independent variable | img/vocab/independent-variable.svg | Author: Dendrite Lab. License: CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/ | Original diagram in this repository |
+| dependent variable | img/vocab/dependent-variable.svg | Author: Dendrite Lab. License: CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/ | Original diagram in this repository |
+| controlled variables | img/vocab/controlled-variables.svg | Author: Dendrite Lab. License: CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/ | Original diagram in this repository |
+| digestion | img/vocab/digestion.svg | Author: Dendrite Lab. License: CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/ | Original diagram in this repository |
+| glucose | img/vocab/glucose.svg | Author: Dendrite Lab. License: CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/ | Original diagram in this repository |
+| amino acids | img/vocab/amino-acids.svg | Author: Dendrite Lab. License: CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/ | Original diagram in this repository |
+| cellular respiration | img/vocab/cellular-respiration.png | Author: Zlir'a. License: CC BY-SA 4.0. https://creativecommons.org/licenses/by-sa/4.0/ | https://commons.wikimedia.org/wiki/File:Cellular_respiration_EN.svg |
+| growth | img/vocab/growth.svg | Author: Dendrite Lab. License: CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/ | Original diagram in this repository |
+| organelle | img/vocab/organelle.jpg | Author: Mariana Ruiz Villarreal (LadyofHats). License: Public domain. https://creativecommons.org/publicdomain/mark/1.0/ | https://commons.wikimedia.org/wiki/File:Animal_cell_structure_en.svg |
+| nucleus | img/vocab/nucleus.png | Author: Mariana Ruiz Villarreal (LadyofHats). License: Public domain. https://creativecommons.org/publicdomain/mark/1.0/ | https://commons.wikimedia.org/wiki/File:Diagram_human_cell_nucleus.svg |
+| mitochondria | img/vocab/mitochondria.jpg | Author: OpenStax. License: CC BY 4.0. https://creativecommons.org/licenses/by/4.0/ | https://commons.wikimedia.org/wiki/File:0315_Mitochondrion_new.jpg |
+| chloroplast | img/vocab/chloroplast.jpg | Author: Charles Molnar and Jane Gair, OpenStax. License: CC BY-SA 4.0. https://creativecommons.org/licenses/by-sa/4.0/ | https://commons.wikimedia.org/wiki/File:Features_of_a_chloroplast.jpg |
+| cell wall | img/vocab/cell-wall.svg | Author: Mariana Ruiz Villarreal (LadyofHats). License: Public domain. https://creativecommons.org/publicdomain/mark/1.0/ | https://commons.wikimedia.org/wiki/File:Plant_cell_wall_diagram-en.svg |
+| unicellular | img/vocab/unicellular.svg | Author: Deuterostome. License: CC BY-SA 4.0. https://creativecommons.org/licenses/by-sa/4.0/ | https://commons.wikimedia.org/wiki/File:Paramecium_diagram.svg |
+| multicellular | img/vocab/hierarchy.png | Author: Rupali Raju, CK-12 Foundation. License: CC BY-SA 3.0. https://creativecommons.org/licenses/by-sa/3.0/ | https://commons.wikimedia.org/wiki/File:Levels_of_Organization_Organism.png |
+| prokaryote | img/vocab/prokaryote.svg | Author: Ali Zifan. License: CC BY-SA 4.0. https://creativecommons.org/licenses/by-sa/4.0/ | https://commons.wikimedia.org/wiki/File:Prokaryote_cell.svg |
+| eukaryote | img/vocab/organelle.jpg | Author: Mariana Ruiz Villarreal (LadyofHats). License: Public domain. https://creativecommons.org/publicdomain/mark/1.0/ | https://commons.wikimedia.org/wiki/File:Animal_cell_structure_en.svg |
+| domain | img/vocab/domain.png | Author: C3lin. License: Public domain. https://creativecommons.org/publicdomain/mark/1.0/ | https://commons.wikimedia.org/wiki/File:3_domains_of_life.png |
+| tissue | img/vocab/tissue.jpg | Author: Berkshire Community College Bioscience Image Library. License: CC0. https://creativecommons.org/publicdomain/zero/1.0/ | https://commons.wikimedia.org/wiki/File:Skeletal_Muscle_Tissue.jpg |
+| organ | img/vocab/organ.svg | Author: ZooFari. License: CC BY-SA 3.0. https://creativecommons.org/licenses/by-sa/3.0/ | https://commons.wikimedia.org/wiki/File:Heart_diagram_blood_flow_en.svg |
+| organ system | img/vocab/organ-system.svg | Author: Mariana Ruiz Villarreal (LadyofHats) and Jmarchn. License: Public domain. https://creativecommons.org/publicdomain/mark/1.0/ | https://commons.wikimedia.org/wiki/File:Digestive_system_diagram_en.svg |
+| hierarchy | img/vocab/hierarchy.png | Author: Rupali Raju, CK-12 Foundation. License: CC BY-SA 3.0. https://creativecommons.org/licenses/by-sa/3.0/ | https://commons.wikimedia.org/wiki/File:Levels_of_Organization_Organism.png |
+| interact | img/vocab/interact.svg | Author: Dendrite Lab. License: CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/ | Original diagram in this repository |
+| genetic factor | img/vocab/genetic-factor.svg | Author: Dendrite Lab. License: CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/ | Original diagram in this repository |
+| environmental factor | img/vocab/environmental-factor.svg | Author: Dendrite Lab. License: CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/ | Original diagram in this repository |
+| breed | img/vocab/breed.svg | Author: Dendrite Lab. License: CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/ | Original diagram in this repository |
+| variable | img/vocab/variable.svg | Author: Dendrite Lab. License: CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/ | Original diagram in this repository |
+| data | img/vocab/data.svg | Author: Dendrite Lab. License: CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/ | Original diagram in this repository |
+| stimulus | img/vocab/stimulus.svg | Author: Dendrite Lab. License: CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/ | Original diagram in this repository |
+| sensory receptor | img/vocab/sensory-receptor.svg | Author: Dendrite Lab. License: CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/ | Original diagram in this repository |
+| neuron | img/vocab/neuron.jpg | Author: OpenStax. License: CC BY 4.0. https://creativecommons.org/licenses/by/4.0/ | https://commons.wikimedia.org/wiki/File:1206_The_Neuron.jpg |
+| reflex | img/vocab/reflex.jpg | Author: Ruth Lawson, Otago Polytechnic. License: CC BY 3.0. https://creativecommons.org/licenses/by/3.0/ | https://commons.wikimedia.org/wiki/File:Anatomy_and_physiology_of_animals_A_reflex_arc.jpg |
+| learned behavior | img/vocab/learned-behavior.svg | Author: Dendrite Lab. License: CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/ | Original diagram in this repository |
+| asexual reproduction | img/vocab/asexual-reproduction.svg | Author: Dendrite Lab. License: CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/ | Original diagram in this repository |
+| sexual reproduction | img/vocab/sexual-reproduction.svg | Author: Dendrite Lab. License: CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/ | Original diagram in this repository |
+| sex cell | img/vocab/sex-cell.svg | Author: Dendrite Lab. License: CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/ | Original diagram in this repository |
+| clone | img/vocab/clone.svg | Author: Dendrite Lab. License: CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/ | Original diagram in this repository |
+| genetic variation | img/vocab/genetic-variation.svg | Author: Dendrite Lab. License: CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/ | Original diagram in this repository |
+| photosynthesis | img/vocab/photosynthesis.svg | Author: ZooFari. License: Public domain. https://creativecommons.org/publicdomain/mark/1.0/ | https://commons.wikimedia.org/wiki/File:Photosynthesis_equation.svg |
+| anaerobic respiration | img/vocab/anaerobic-respiration.svg | Author: Dendrite Lab. License: CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/ | Original diagram in this repository |
+| fermentation | img/vocab/fermentation.svg | Author: Dendrite Lab. License: CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/ | Original diagram in this repository |
+| biotic | img/vocab/biotic.svg | Author: Dendrite Lab. License: CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/ | Original diagram in this repository |
+| abiotic | img/vocab/abiotic.svg | Author: Dendrite Lab. License: CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/ | Original diagram in this repository |
+| producer | img/vocab/producer.svg | Author: Dendrite Lab. License: CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/ | Original diagram in this repository |
+| decomposer | img/vocab/decomposer.svg | Author: Dendrite Lab. License: CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/ | Original diagram in this repository |
+| carbon cycle | img/vocab/carbon-cycle.jpg | Author: NASA. License: Public domain. https://creativecommons.org/publicdomain/mark/1.0/ | https://commons.wikimedia.org/wiki/File:Carbon_cycle_NASA.jpg |
+| chromosome | img/vocab/chromosome.jpg | Author: OpenStax. License: CC BY 4.0. https://creativecommons.org/licenses/by/4.0/ | https://commons.wikimedia.org/wiki/File:0330_Homologous_Pair_of_Chromosomes.jpg |
+| DNA | img/vocab/dna.jpg | Author: OpenStax. License: CC BY 4.0. https://creativecommons.org/licenses/by/4.0/ | https://commons.wikimedia.org/wiki/File:0322_DNA_Nucleotides_Numbered.jpg |
+| gene | img/vocab/gene.jpg | Author: OpenStax. License: CC BY 4.0. https://creativecommons.org/licenses/by/4.0/ | https://commons.wikimedia.org/wiki/File:Figure_11_01_02.jpg |
+| protein | img/vocab/protein.svg | Author: Dendrite Lab. License: CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/ | Original diagram in this repository |
+| allele | img/vocab/allele.svg | Author: Dendrite Lab. License: CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/ | Original diagram in this repository |
+| mutation | img/vocab/mutation.svg | Author: Dendrite Lab. License: CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/ | Original diagram in this repository |
+| harmful mutation | img/vocab/harmful-mutation.svg | Author: Dendrite Lab. License: CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/ | Original diagram in this repository |
+| beneficial mutation | img/vocab/beneficial-mutation.svg | Author: Dendrite Lab. License: CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/ | Original diagram in this repository |
+| neutral mutation | img/vocab/neutral-mutation.svg | Author: Dendrite Lab. License: CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/ | Original diagram in this repository |
+| inherited | img/vocab/inherited.svg | Author: Dendrite Lab. License: CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/ | Original diagram in this repository |
+| dominant allele | img/vocab/dominant-allele.svg | Author: Dendrite Lab. License: CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/ | Original diagram in this repository |
+| recessive allele | img/vocab/recessive-allele.svg | Author: Dendrite Lab. License: CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/ | Original diagram in this repository |
+| genotype | img/vocab/genotype.svg | Author: Dendrite Lab. License: CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/ | Original diagram in this repository |
+| phenotype | img/vocab/phenotype.svg | Author: Dendrite Lab. License: CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/ | Original diagram in this repository |
+| Punnett square | img/vocab/punnett-square.svg | Author: Pbroks13. License: CC BY-SA 3.0. https://creativecommons.org/licenses/by-sa/3.0/ | https://commons.wikimedia.org/wiki/File:Punnett_Square.svg |
+| criteria | img/vocab/criteria.svg | Author: Dendrite Lab. License: CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/ | Original diagram in this repository |
+| constraints | img/vocab/constraints.svg | Author: Dendrite Lab. License: CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/ | Original diagram in this repository |
+| prototype | img/vocab/prototype.svg | Author: Dendrite Lab. License: CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/ | Original diagram in this repository |
+| trade-off | img/vocab/trade-off.svg | Author: Dendrite Lab. License: CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/ | Original diagram in this repository |
+| rejection | img/vocab/rejection.svg | Author: Dendrite Lab. License: CC0 1.0. https://creativecommons.org/publicdomain/zero/1.0/ | Original diagram in this repository |
 
-Glucose and cellular respiration are key words in more than one lesson. Each uses one shared diagram. The pop-up shows that lesson's own definition.
-
+Glucose and cellular respiration are key words in more than one lesson. Each uses one picture. The card shows that lesson's own definition.

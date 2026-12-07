@@ -40,7 +40,8 @@ function openCard(term,def,opener){
   const back=document.createElement('div');
   back.id='vocab-back';
   back.className='vocab-back';
-  const fig=meta?'<figure class="vocab-fig"><img src="'+esc(meta.src)+'" alt="'+esc(meta.alt)+'" width="400" height="280"><figcaption class="vocab-credit" data-no-read>'+esc(meta.credit)+'</figcaption></figure>':'';
+  const credit = meta ? (esc(meta.credit || '') + (meta.source ? '<br><a href="' + esc(meta.source) + '">' + esc(meta.source) + '</a>' : '')) : '';
+  const fig=meta?'<figure class="vocab-fig"><img src="'+esc(meta.src)+'" alt="'+esc(meta.alt)+'" width="400" height="280"><figcaption class="vocab-credit" data-no-read>'+credit+'</figcaption></figure>':'';
   const bar=window.ReadAloud?ReadAloud.barHTML('#vocab-read','Read the word and its definition aloud',{before:term,beforeEl:'vocab-title'}):'';
   const defHtml=window.ReadAloud?ReadAloud.sentencesHTML(def):esc(def);
   back.innerHTML='<div class="vocab-card" role="dialog" aria-modal="true" aria-labelledby="vocab-title" aria-describedby="vocab-def">'+

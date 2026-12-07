@@ -71,8 +71,9 @@ button.keyword:hover,button.keyword:focus-visible{color:#fff;background:#1a333d;
 .vocab-card h2{margin:0 48px 8px 0;font-size:22px}
 .vocab-x{position:absolute;top:10px;right:10px;margin:0}
 .vocab-fig{margin:0 0 8px}
-.vocab-fig img{width:100%;height:auto;max-height:240px;object-fit:contain;background:#f7f4ec;border-radius:10px;display:block}
-.vocab-credit{margin-top:6px;font-size:12px;color:#9fb3c0}
+.vocab-fig img{width:100%;height:auto;max-height:280px;object-fit:contain;background:#fff;border-radius:10px;display:block}
+.vocab-credit{margin-top:6px;font-size:12px;color:#9fb3c0;line-height:1.35}
+.vocab-credit a{color:#9fd4ff;word-break:break-all}
 .vocab-def{font-size:18px;margin:8px 0}
 .vocab-hint{margin:8px 0 0}
 @media (max-width:640px){.vocab-credit{font-size:14px}}
