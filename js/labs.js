@@ -30,14 +30,24 @@ function station(root,cfg,api){
  function set(patch){Object.assign(s,patch||{});render(false);}
  function render(full){
   const st=cfg.steps[step],ok=!done&&st.check(s);
+  const R=ReadAloud.sentencesHTML;
   if(full||!root.querySelector('#lab-view')){
-   root.innerHTML=`<p class="muted">${cfg.standard} · ${esc(cfg.kicker)} · <a href="#/learn/${cfg.standard}">Read the lesson</a></p><h1>${esc(cfg.title)}</h1><p class="muted">${esc(cfg.blurb)}</p>
-   <div class="card lab-stage" id="lab-view"></div><div id="lab-ctrl" class="card"></div><div class="card" id="lab-step" aria-live="polite"></div>`;}
+   if(full&&root.querySelector('#lab-view'))ReadAloud.stop();
+   root.innerHTML=`<p class="muted">${cfg.standard} · ${esc(cfg.kicker)} · <a href="#/learn/${cfg.standard}">Read the lesson</a></p>
+   ${ReadAloud.barHTML('#lab-intro','Read the station introduction aloud')}
+   <div id="lab-intro"><h1><span class="rsent">${esc(cfg.title)}</span></h1><p class="muted">${R(cfg.blurb)}</p></div>
+   <div class="card lab-stage" id="lab-view"></div><div id="lab-ctrl" class="card"></div>
+   <div class="card" id="lab-stepcard">${ReadAloud.barHTML('#lab-read','Read this step aloud')}<div id="lab-step" aria-live="polite"></div></div>`;}
   root.querySelector('#lab-view').innerHTML=cfg.view(s);
   if(full||cfg.rebuildControls){root.querySelector('#lab-ctrl').innerHTML=cfg.controls(s);cfg.bind(root,s,set);}
   const box=root.querySelector('#lab-step');
-  if(done){box.innerHTML=`<p><b>Station done. +25 points.</b></p><p>${esc(cfg.summary)}</p><a class="btn" href="#/practice?std=${cfg.standard}">10 questions on ${cfg.standard}</a><a class="btn alt" href="#/labs">More stations</a>`;return;}
-  box.innerHTML=`<p class="muted">Can you… ${step+1}/${cfg.steps.length}</p><p><b>${esc(st.prompt)}</b></p>${!ok&&st.hint?`<p class="muted">${esc(st.hint)}</p>`:''}${ok?`<div class="why">${esc(st.why)}</div><button class="btn" id="lab-next">${step+1>=cfg.steps.length?'Finish station':'Got it — next'}</button>`:''}`;
+  const readBtn=root.querySelector('#lab-stepcard .read-btn');
+  if(readBtn)readBtn.setAttribute('aria-label',done?'Read the station summary aloud':'Read this step aloud');
+  const stepHTML=done
+    ?`<div id="lab-read"><p><b>${R('Station done. +25 points.')}</b></p><p>${R(cfg.summary)}</p></div><a class="btn" href="#/practice?std=${cfg.standard}">10 questions on ${cfg.standard}</a><a class="btn alt" href="#/labs">More stations</a>`
+    :`<div id="lab-read"><p class="muted">${R('Can you… '+(step+1)+' of '+cfg.steps.length)}</p><p><b>${R(st.prompt)}</b></p>${!ok&&st.hint?`<p class="muted">${R(st.hint)}</p>`:''}${ok?`<div class="why">${R(st.why)}</div>`:''}</div>${ok?`<button class="btn" id="lab-next">${step+1>=cfg.steps.length?'Finish station':'Got it — next'}</button>`:''}`;
+  const key=done?'done':step+'|'+(ok?1:0);
+  if(box.dataset.key!==key){box.dataset.key=key;box.innerHTML=stepHTML;}
   const nb=box.querySelector('#lab-next');if(nb)nb.onclick=()=>{api.sound('ok');if(step+1>=cfg.steps.length){done=true;api.clear(cfg.id);api.sound('win');}else{step++;s._step=step;if(cfg.onStep)cfg.onStep(s,step);}render(true);};
  }
  render(true);
